@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "alg": "ES256",
+      "crv": "P-256",
+      "kid": "l7kuoAvNncotzqK4CT7i35XR7qbJBl1Z",
+      "kty": "EC",
+      "x": "b5kwvobSheu1q0IsfQLaj-H8T8uVWcz0HND8rkBid-M",
+      "y": "9n6uYdmEJ50qFElrZ66GoqEeWiYM-fsOieRi6lqdbtw"
+    }
+  ]
+}
