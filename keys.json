@@ -7,6 +7,13 @@
       "kty": "EC",
       "x": "b5kwvobSheu1q0IsfQLaj-H8T8uVWcz0HND8rkBid-M",
       "y": "9n6uYdmEJ50qFElrZ66GoqEeWiYM-fsOieRi6lqdbtw"
+    },
+    {
+      "alg": "RS256",
+      "e": "AQAB",
+      "kid": "FkbqZRoXIU0PRhHaNTaWreqLCHAWuCzz",
+      "kty": "RSA",
+      "n": "nr6oFvrDrbXqZvt7quikA3u7jl-Stxmldr7hxkxk3K1T1Y3Kj6XJiBjRkxeO6xx7OSrMKjXPPCx0Qg8-VdlTsRv_cPzdJiirKg4KzwCWHj26jGJMRV1zQM0tR8IZxUFT7XFFYjOmfm4Mq2lR5V3rz6SFpHaU-e5SlTwk6_8N9JoPYFGfgE_HABdJzMZHal1NLer9oc2wGdFhEDxT5CO6rhD1PuAPno6fHtxgF7Jpeu7B6nml-7x03xXdhDB2PV-vy6ZQQ4lqTO7jm2sgzzGijhM1pJs_OlpMG9lf6svx97jU0w8nZRjHiBJ7c8VvCTpQd05PEmGvjTklhuzM0gKC8Q"
     }
   ]
 }
