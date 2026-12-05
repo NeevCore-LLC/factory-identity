@@ -1,0 +1,16 @@
+{
+  "authorization_endpoint": "",
+  "id_token_signing_alg_values_supported": [
+    "RS256",
+    "ES256",
+    "ES384"
+  ],
+  "issuer": "https://neevcore-llc.github.io/factory-identity",
+  "jwks_uri": "https://neevcore-llc.github.io/factory-identity/keys.json",
+  "response_types_supported": [
+    "id_token"
+  ],
+  "subject_types_supported": [
+    "public"
+  ]
+}
