@@ -3,13 +3,6 @@
     {
       "alg": "RS256",
       "e": "AQAB",
-      "kid": "ptyzivQeqMaXb726aiE66gCIO50MSuaY",
-      "kty": "RSA",
-      "n": "0_xfGGkJrS62PahplWCjIAOWs0NSFJ1zSTKGWVKXCEfEUtbnRYdnEo-TzUj6-oLOQV72SJLBlw3cRKXk46jUfgDn2hOE37Y7JjzXh2SmwXExfT58VDIsnmJUSpgg4FcMzw1qCYjnsVpI_c0OoaUZVGG3AL2IqdjqVG1QVqlND_u6lw-EjL-jkTg3vwVFb64fcVIC3pgogbJlYkmtuJtfWmZU9TiwOKmmKCBG3Oi3qAls4lgGjxxptHMsZYhJV493EL1VZYvYO4Zmy-RiGPH7UgNrVAPYyQdAyZvSESA5TzVoblH8j23BxP_NN4OnNBQmCeGCyiD1gcBGnEbO1IOP8Q"
-    },
-    {
-      "alg": "RS256",
-      "e": "AQAB",
       "kid": "3NjZ339Wa4XCAnQub7nDdK0ePwJUrFiS",
       "kty": "RSA",
       "n": "8IuYJWiQIpj3UX_yFaD_I5E-NregzRBFyPb2CHzADPhccTtf5_KfVFQzRfCqdPRLmdDf3o0HYftWzIysjUojoEjdsgrdJr0fiYgaQsXbQKjyyFt8XvwMX945cJyRndnIPVd-zn-uVNGeCQU1v_pWxD738a4gcTO25LnnPuPDuNuprqspwweIJ0rV5Flaz1O1wyVsaql1KqCtqXPy-HeNMvkZOwI5x3_JbCRUOEQ9x7RObAkhX6iH4YcB5e03xSEBu9ClToGbr1MN2WYIPlsQ08rZM783CckjPGIVATjF9vN5s3WlhfXpgtbuHgZPDjUJd9SpWyrlKjesDpPlgoYdyQ"
